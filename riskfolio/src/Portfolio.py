@@ -2450,7 +2450,7 @@ class Portfolio(object):
             elif self.sht == True:
                 constraints += [
                     cp.sum(cp.pos(w)) * 1000
-                    <= (self.budget + self.uppersht) * k * 1000,
+                    <= (self.budget + self.budgetsht) * k * 1000,
                     cp.sum(cp.neg(w)) * 1000 <= self.budgetsht * k * 1000,
                 ]
                 if flag_int:
@@ -2473,7 +2473,7 @@ class Portfolio(object):
 
             elif self.sht == True:
                 constraints += [
-                    cp.sum(cp.pos(w)) * 1000 <= (self.budget + self.uppersht) * 1000,
+                    cp.sum(cp.pos(w)) * 1000 <= (self.budget + self.budgetsht) * 1000,
                     cp.sum(cp.neg(w)) * 1000 <= self.budgetsht * 1000,
                 ]
                 if flag_int:
@@ -4261,7 +4261,7 @@ class Portfolio(object):
             elif self.sht == True:
                 constraints += [
                     cp.sum(cp.pos(w)) * 1000
-                    <= (self.budget + self.uppersht) * k * 1000,
+                    <= (self.budget + self.budgetsht) * k * 1000,
                     cp.sum(cp.neg(w)) * 1000 <= self.budgetsht * k * 1000,
                 ]
 
@@ -4284,7 +4284,7 @@ class Portfolio(object):
                     ]
             elif self.sht == True:
                 constraints += [
-                    cp.sum(cp.pos(w)) * 1000 <= (self.budget + self.uppersht) * 1000,
+                    cp.sum(cp.pos(w)) * 1000 <= (self.budget + self.budgetsht) * 1000,
                     cp.sum(cp.neg(w)) * 1000 <= self.budgetsht * 1000,
                 ]
                 if flag_int:
@@ -4604,7 +4604,7 @@ class Portfolio(object):
             elif self.sht == True:
                 constraints += [
                     cp.sum(cp.pos(w)) * 1000
-                    <= (self.budget + self.uppersht) * k * 1000,
+                    <= (self.budget + self.budgetsht) * k * 1000,
                     cp.sum(cp.neg(w)) * 1000 <= self.budgetsht * k * 1000,
                 ]
         else:
@@ -4613,7 +4613,7 @@ class Portfolio(object):
                 constraints += [w <= self.upperlng, w * 1000 >= 0]
             elif self.sht == True:
                 constraints += [
-                    cp.sum(cp.pos(w)) * 1000 <= (self.budget + self.uppersht) * 1000,
+                    cp.sum(cp.pos(w)) * 1000 <= (self.budget + self.budgetsht) * 1000,
                     cp.sum(cp.neg(w)) * 1000 <= self.budgetsht * 1000,
                 ]
 
@@ -4930,7 +4930,7 @@ class Portfolio(object):
             elif self.sht == True:
                 constraints += [
                     cp.sum(cp.pos(w)) * 1000
-                    <= (self.budget + self.uppersht) * k * 1000,
+                    <= (self.budget + self.budgetsht) * k * 1000,
                     cp.sum(cp.neg(w)) * 1000 <= self.budgetsht * k * 1000,
                 ]
                 if flag_int:
@@ -4952,7 +4952,7 @@ class Portfolio(object):
                     ]
             elif self.sht == True:
                 constraints += [
-                    cp.sum(cp.pos(w)) * 1000 <= (self.budget + self.uppersht) * 1000,
+                    cp.sum(cp.pos(w)) * 1000 <= (self.budget + self.budgetsht) * 1000,
                     cp.sum(cp.neg(w)) * 1000 <= self.budgetsht * 1000,
                 ]
                 if flag_int:
